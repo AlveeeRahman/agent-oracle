@@ -1,3 +1,5 @@
+**[Agent Oracle on BuildForPeople](https://buildforpeople.dev/p/agent-oracle)** is the main page for this project: what it does, who it is for and how to get it.
+
 <p align="center">
   <a href="https://alveeerahman.github.io/agent-oracle/"><img src="docs/assets/icon.png" alt="Agent Oracle" width="128" height="128"></a>
 </p>
